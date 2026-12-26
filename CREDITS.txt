@@ -1,0 +1,16 @@
+GROSSE BASTON — CRÉDITS
+
+VOIX
+Toutes les voix sont des voix de synthèse, fabriquées sur ordinateur. Aucune ne représente ni n'imite une personne connue.
+Les personnages sont inventés. Hauteur, débit et timbre ont été modifiés pour le jeu.
+
+- Narrateur, L'Algorithme : voix « gilles » pour Piper (fr_FR, medium). Licence CC0 (domaine public).
+  Données : CSS10 French, lectures LibriVox. https://www.kaggle.com/datasets/bryanpark/french-single-speaker-speech-dataset
+- Kenza : voix « siwis » pour Piper (fr_FR, medium). Licence CC BY 4.0.
+  Données : SIWIS French Speech Synthesis Database, Université d'Édimbourg. https://datashare.ed.ac.uk/handle/10283/2353
+  Modèle de départ : Hi-Fi Multi-Speaker English TTS Dataset, NVIDIA (CC BY 4.0). https://www.openslr.org/109/
+- Tous les autres personnages : voix « mls » pour Piper (fr_FR, medium, 125 locuteurs). Licence CC BY 4.0.
+  Données : Multilingual LibriSpeech (MLS), lectures LibriVox. https://www.openslr.org/94/
+- Modèles diffusés par le projet Piper : https://huggingface.co/rhasspy/piper-voices
+
+Licence CC BY 4.0 : https://creativecommons.org/licenses/by/4.0/deed.fr (modifications : hauteur, débit, filtres, coupes)
